@@ -451,7 +451,7 @@ app.all('/api/read-only', (req, res) => {
 // API Documentation endpoint
 app.get('/api/docs', (req, res) => {
     res.status(200).json({
-        apiName: 'REST API Response Codes Demo',
+        apiName: 'Postika Task - REST API Response Codes Demo',
         version: '1.0.0',
         endpoints: [
             { method: 'GET', path: '/health', description: 'Health check' },
